@@ -1,0 +1,380 @@
+body {
+  width: 375px;
+  height: 667px;
+  max-width: 80%;
+  padding: 20px;
+
+  max-width: 375px;
+  width: 80%;
+  margin: 20px auto;
+  box-sizing: border-box;
+  background-color: #1d1f34;
+
+  background-image: url(img/backg.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+h2 {
+  position: relative;
+  right: 30px;
+  color: white;
+  font-size: 2em;
+  margin-left: 35px;
+}
+#usern {
+  color: white;
+}
+
+#firstn {
+  border-radius: 10px;
+  border: #ff5722 solid 1px;
+  background-color: #1d1f34;
+  color: white;
+  width: 100px;
+  max-width: 50%;
+  padding: 5px;
+  margin: 5px;
+}
+#lastn {
+  border-radius: 10px;
+  border: #ff5722 solid 1px;
+  background-color: #1d1f34;
+  color: white;
+  width: 100px;
+  max-width: 50%;
+  padding: 5px;
+  margin: 5px;
+}
+#email {
+  border-radius: 10px;
+  border: #ff5722 solid 1px;
+  background-color: #1d1f34;
+  color: white;
+  width: 160px;
+  max-width: 150%;
+  width: 228px;
+  padding: 5px;
+  margin: 5px;
+}
+
+#spass {
+  border-radius: 10px;
+  border: #ff5722 solid 1px;
+  background-color: #1d1f34;
+  color: white;
+  width: 160px;
+  max-width: 150%;
+  width: 228px;
+  padding: 5px;
+  margin: 5px;
+}
+#cpass {
+  border-radius: 10px;
+  border: #ff5722 solid 1px;
+  background-color: #1d1f34;
+  color: white;
+  width: 160px;
+  max-width: 150%;
+  width: 228px;
+  padding: 5px;
+  margin: 5px;
+}
+
+.signin {
+  color: white;
+}
+.agree {
+  color: white;
+  padding-top: 15px;
+}
+
+button {
+  border-radius: 10px;
+  border: none;
+  background-color: #ff5722;
+  margin-top: 20px;
+  padding: 1px;
+  max-width: 150%;
+  width: 248px;
+  color: white;
+  font-size: 1rem;
+  font-size: larger;
+}
+button:hover {
+  background-color: ;
+}
+button:active {
+  background-color: #e39178;
+}
+
+.content {
+  max-width: 80%;
+  padding: 25px;
+  padding-left: 40px;
+  width: 80%;
+  border-radius: 20px;
+  align-items: center;
+
+  height: 550px;
+  max-width: 80%;
+
+  max-width: 375px;
+  width: 80%;
+  margin: 20px auto;
+  background: transparent;
+  backdrop-filter: blur(3px);
+  border: whitesmoke 0.5px solid;
+}
+
+.sgn {
+  color: #ff5722;
+  border: none;
+  text-decoration: none;
+}
+.sgn:active {
+  background-color: #982806;
+  border: none;
+}
+.copy2 {
+  color: white;
+  font-size: 0.5rem;
+  max-width: 80%;
+  padding: 85px;
+  width: 80%;
+  justify-content: center;
+  align-content: center;
+}
+.well {
+  font-size: small;
+  color: white;
+  font-weight: 300;
+  opacity: 0.7;
+}
+#usern {
+  border-radius: 10px;
+  border: #ff5722 solid 1px;
+  background-color: #1d1f34;
+
+  width: 160px;
+  max-width: 150%;
+  width: 228px;
+  padding: 5px;
+  margin: 5px;
+}
+#usern:hover {
+  background-color: #2c2d42;
+}
+
+.dont {
+  color: white;
+  margin-top: 20px;
+  padding: 20px;
+}
+
+#pass {
+  border-radius: 10px;
+  border: #ff5722 solid 1px;
+  background-color: #1d1f34;
+  color: white;
+  width: 160px;
+  max-width: 150%;
+  width: 228px;
+  padding: 5px;
+  margin: 5px;
+}
+
+.Signn {
+  color: white;
+  font-size: small;
+  margin-top: 5px;
+  align-items: center;
+  padding: 15px;
+}
+a {
+  text-decoration: none;
+  color: #ff5722;
+}
+a:active {
+  background-color: #de6e4d;
+}
+.Enteryour {
+  color: white;
+  font-size: 15px;
+  margin-top: 50px;
+  align-items: center;
+  justify-items: center;
+}
+.reset {
+  color: white;
+}
+.adds {
+  margin-top: 3px;
+  align-items: center;
+}
+.try {
+  padding-left: 58px;
+}
+.reset {
+  padding-top: 20px;
+  padding-left: 20px;
+  align-items: center;
+}
+
+#otp {
+  width: 30px;
+  height: 30px;
+  font-size: 18px;
+  padding: 5px;
+  border: 1px solid #ff5722;
+  border-radius: 5px;
+  margin: 5px;
+  background-color: #1d1f34;
+  color: white;
+  font-size: larger;
+  align-items: center;
+  padding-left: 14px;
+}
+
+.sent {
+  color: white;
+  padding-left: 40px;
+}
+.check {
+  font-size: x-large;
+  padding-left: 28px;
+  padding-bottom: 15px;
+}
+.code {
+  padding-left: 75px;
+  color: white;
+}
+.vry {
+  font-size: small;
+  font-size: 20px;
+}
+.vry1 {
+  color: white;
+}
+
+.senda {
+  font-size: 5px;
+  font-size: 22px;
+  background: transparent;
+  backdrop-filter: blur(3px);
+  border: whitesmoke solid 1px;
+}
+.senda:active {
+  background-color: wheat;
+}
+
+.countdown {
+  color: whitesmoke;
+  font-size: 25px;
+  font-weight: bold;
+  text-align: center;
+  animation: countdown 30s linear backwards;
+}
+
+@keyframes countdown {
+  0% {
+    content: "30";
+  }
+  3.33% {
+    content: "29";
+  }
+  6.66% {
+    content: "28";
+  }
+  10% {
+    content: "27";
+  }
+  13.33% {
+    content: "26";
+  }
+  16.66% {
+    content: "25";
+  }
+  20% {
+    content: "24";
+  }
+  23.33% {
+    content: "23";
+  }
+  26.66% {
+    content: "22";
+  }
+  30% {
+    content: "21";
+  }
+  33.33% {
+    content: "20";
+  }
+  36.66% {
+    content: "19";
+  }
+  40% {
+    content: "18";
+  }
+  43.33% {
+    content: "17";
+  }
+  46.66% {
+    content: "16";
+  }
+  50% {
+    content: "15";
+  }
+  53.33% {
+    content: "14";
+  }
+  56.66% {
+    content: "13";
+  }
+  60% {
+    content: "12";
+  }
+  63.33% {
+    content: "11";
+  }
+  66.66% {
+    content: "10";
+  }
+  70% {
+    content: "9";
+  }
+  73.33% {
+    content: "8";
+  }
+  76.66% {
+    content: "7";
+  }
+  80% {
+    content: "6";
+  }
+  83.33% {
+    content: "5";
+  }
+  86.66% {
+    content: "4";
+  }
+  90% {
+    content: "3";
+  }
+  93.33% {
+    content: "2";
+  }
+  96.66% {
+    content: "1";
+  }
+  100% {
+    content: "0";
+  }
+}
+
+.countdown::before {
+  content: "";
+  animation: inherit;
+}

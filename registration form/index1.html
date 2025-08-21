@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="form.css" />
+  </head>
+
+  <body>
+    <div class="content">
+      <h2>Sign Up</h2>
+      <form action="">
+        <label for="firstn"></label>
+        <input
+          type="text"
+          name="firstname"
+          id="firstn"
+          required
+          placeholder="First Name"
+        />
+
+        <label for="lastn"></label>
+        <input
+          type="text"
+          name="lastname"
+          id="lastn"
+          required
+          placeholder="Last Name"
+        />
+        <br />
+        <label for="email"></label>
+        <input
+          type="text"
+          name="email"
+          id="email"
+          required
+          placeholder="email"
+        />
+
+        <br />
+
+        <label for="spass"></label>
+        <input
+          type="text"
+          name="password"
+          id="spass"
+          required
+          placeholder="Password"
+          minlength="10"
+          maxlength="20"
+        />
+
+        <br />
+
+        <label for="cpass"></label>
+        <input
+          type="text"
+          name="password"
+          id="cpass"
+          required
+          placeholder=" Confirm Password"
+          minlength="10"
+          maxlength="20"
+        />
+
+        <div class="agree">
+          <label for="check"></label>
+          <input type="checkbox" id="check" required /> I Agree with
+          <a href="privacy.html">privacy</a> and
+          <a href="policy.html">policyc</a>
+        </div>
+
+        <button>Sign Up</button>
+      </form>
+      <br />
+
+      <div class="signin">
+        Already have an account? <a href="index.html" class="sgn"> Sign in</a>
+      </div>
+
+      <div class="copy2">powered by Alex &copy;2025</div>
+    </div>
+  </body>
+</html>

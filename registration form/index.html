@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="form.css" />
+  </head>
+
+  <body>
+    <div class="content">
+      <h2>Login</h2>
+
+      <div class="well">Welcome back please login to your account</div>
+      <br />
+
+      <form action="">
+        <label for="usern"></label>
+        <input
+          type="text"
+          name="username"
+          id="usern"
+          placeholder="User Name"
+          required
+          maxlength="8"
+        />
+        <br />
+        <label for="pass"></label>
+        <input
+          type="password"
+          name="password"
+          id="pass"
+          placeholder="Password"
+          required
+          maxlength="20"
+          min="10"
+        />
+        <br />
+        <div class="Signn">
+          <input type="checkbox" name="checkbox" id="checkbox" required />
+          <label for="checkbox">Remember me</label>
+
+          <a href="resetpass.html">Forget Password</a>
+        </div>
+        <button class="bttn">SIgn Up</button>
+
+        <div class="dont">
+          Don't have account<a href="index1.html"> Sign Up</a>
+        </div>
+
+        <div class="copy2">powered by Alex &copy;2025</div>
+      </form>
+    </div>
+  </body>
+</html>
